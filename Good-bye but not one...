@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For my favourite person cousin/person💋💌</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior<meta charset="UTF-8">
+  <meta charset="UTF-8">
+: smooth;#42445A
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: #fff8f8;
+      color: #3d3035;
+      overflow-x: hidden;
+    }
+
+    /* Floating hearts */
+    .hearts {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 10;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -30px;
+      font-size: 20px;
+      animation: floatUp linear forwards;
+      opacity: 0.7;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+
+      15% {
+        opacity: 0.8;
+      }
+
+      100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px;
+      background:
+        radial-gradient(circle at top left, #ffdce5, transparent 35%),
+        radial-gradient(circle at bottom right, #e9dcff, transparent 35%),
+        #fff8f8;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      animation: fadeIn 2s ease;
+    }
+
+    .small-title {
+      font-size: 1rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #a66b7b;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 9vw, 7rem);
+      line-height: 1;
+      color: #6c4050;
+      margin-bottom: 25px;
+    }
+
+    .hero p {
+      font-size: 1.25rem;
+      line-height: 1.8;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .scroll-btn {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 14px 28px;
+      border-radius: 30px;
+      background: #6c4050;
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .scroll-btn:hover {
+      transform: translateY(-4px);
+      background: #8b5869;
+    }
+
+    /* Sections */
+    section {
+      padding: 90px 20px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.7rem;
+      color: #6c4050;
+      margin-bottom: 20px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: #856d75;
+      margin-bottom: 50px;
+      font-size: 1.05rem;
+    }
+
+    /* Letter */
+    .letter-section {
+      background: #fff;
+    }
+
+    .letter {
+      max-width: 750px;
+      margin: auto;
+      background: #fffaf0;
+      padding: 50px;
+      border-radius: 8px;
+      box-shadow: 0 15px 40px rgba(80, 40, 50, 0.1);
+      border: 1px solid #eadbd0;
+      position: relative;
+    }
+
+    .letter::before {
+      content: "♡";
+      position: absolute;
+      top: 15px;
+      right: 25px;
+      font-size: 35px;
+      color: #c78698;
+    }
+
+    .letter p {
+      font-size: 1.15rem;
+      line-height: 2;
+      margin-bottom: 20px;
+    }
+
+    .signature {
+      margin-top: 35px;
+      font-style: italic;
+      color: #8a5365;
+    }
+
+    /* Memories */
+    .memories {
+      background: #f9eff3;
+    }
+
+    .memory-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .memory-card {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(80, 40, 50, 0.08);
+      transition: 0.3s;
+    }
+
+    .memory-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .memory-icon {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .memory-card h3 {
+      color: #704454;
+      margin-bottom: 12px;
+    }
+
+    .memory-card p {
+      line-height: 1.7;
+      color: #68575d;
+    }
+
+    /* Things I'll miss */
+    .miss-section {
+      background: #fff;
+    }
+
+    .miss-list {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .miss-item {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 20px;
+      margin-bottom: 15px;
+      background: #fff5f7;
+      border-radius: 14px;
+      transition: 0.3s;
+    }
+
+    .miss-item:hover {
+      transform: translateX(8px);
+    }
+
+    .miss-item span {
+      font-size: 1.5rem;
+    }
+
+    /* Surprise */
+    .surprise {
+      text-align: center;
+      background: linear-gradient(135deg, #f5e4eb, #eee5fa);
+    }
+
+    .surprise-box {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    #surpriseMessage {
+      display: none;
+      margin-top: 30px;
+      padding: 35px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(70, 40, 60, 0.1);
+      font-size: 1.2rem;
+      line-height: 1.9;
+      animation: fadeIn 1s ease;
+    }
+
+    .surprise-btn {
+      border: none;
+      background: #6c4050;
+      color: white;
+      padding: 16px 30px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .surprise-btn:hover {
+      transform: scale(1.05);
+    }
+
+    /* Final */
+    .final {
+      min-height: 70vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: #33262c;
+      color: white;
+    }
+
+    .final-content {
+      max-width: 750px;
+    }
+
+    .final h2 {
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      margin-bottom: 25px;
+      color: #ffe2ea;
+    }
+
+    .final p {
+      font-size: 1.2rem;
+      line-height: 1.9;
+      color: #eadde1;
+    }
+
+    .final-heart {
+      font-size: 4rem;
+      margin-top: 30px;
+      animation: heartbeat 1.5s infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.2);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 700px) {
+      .memory-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .letter {
+        padding: 30px 22px;
+      }
+
+      section {
+        padding: 70px 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating hearts -->
+  <div class="hearts" id="hearts"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+
+      <div class="small-title">
+        A little something for you
+      </div>
+
+      <h1>Until We Meet Again</h1>
+
+      <p>
+        Distance may change where we are,
+        but it doesn't have to change what we mean to each other.
+      </p>
+
+      <a href="#letter" class="scroll-btn">
+        Read My Letter ↓
+      </a>
+
+    </div>
+  </section>
+
+
+  <!-- LETTER -->
+  <section class="letter-section" id="letter">
+
+    <div class="container">
+
+      <h2 class="section-title">
+        A Letter For You
+      </h2>
+
+      <p class="section-subtitle">
+        There are some things that are easier to write than say.
+      </p>
+
+      <div class="letter">
+
+        <p>
+          Dear You,
+        </p>
+
+        <p>
+          I don't really know how to say goodbye properly.
+          Maybe because some people become such an important part
+          of our lives that saying "goodbye" never feels quite right.
+        </p>
+
+        <p>
+          Wherever you're going, I hope you find happiness,
+          beautiful moments, new adventures, and people who remind
+          you how special you are.
+        </p>
+
+        <p>
+          I'll remember the conversations, the laughter,
+          the silly moments, and all those little memories
+          that somehow became important.
+        </p>
+
+        <p>
+          So this isn't really a goodbye.
+          It's simply an "until we meet again."
+        </p>
+
+        <p class="signature">
+          Take care of yourself.<br>
+          Always. ♡
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MEMORIES -->
+  <section class="memories">
+
+    <div class="container">
+
+      <h2 class="section-title">
+        Little Memories
+      </h2>
+
+      <p class="section-subtitle">
+        Some moments are small, but somehow stay with us forever.
+      </p>
+
+      <div class="memory-grid">
+
+        <div class="memory-card">
+          <div class="memory-icon">🌸</div>
+          <h3>The Laughs</h3>
+          <p>
+            All those moments when we laughed over something
+            that probably wasn't even that funny.
+          </p>
+        </div>
+
+        <div class="memory-card">
+          <div class="memory-icon">🌙</div>
+          <h3>The Conversations</h3>
+          <p>
+            The random conversations that somehow turned
+            into memories I'll always remember.
+          </p>
+        </div>
+
+        <div class="memory-card">
+          <div class="memory-icon">✨</div>
+          <h3>The Little Things</h3>
+          <p>
+            The tiny moments that seemed ordinary at the time,
+            but became special because they happened with you.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- THINGS I'LL MISS -->
+  <section class="miss-section">
+
+    <div class="container">
+
+      <h2 class="section-title">
+        Things I'll Miss
+      </h2>
+
+      <p class="section-subtitle">
+        More than I can probably put into words.
+      </p>
+
+      <div class="miss-list">
+
+        <div class="miss-item">
+          <span>💬</span>
+          <p>Your random conversations</p>
+        </div>
+
+        <div class="miss-item">
+          <span>😂</span>
+          <p>Your ability to make ordinary moments funny</p>
+        </div>
+
+        <div class="miss-item">
+          <span>🌷</span>
+          <p>The little things that made being around you special</p>
+        </div>
+
+        <div class="miss-item">
+          <span>☀️</span>
+          <p>The feeling that everything was a little better when you were around</p>
+        </div>
+
+        <div class="miss-item">
+          <span>🤍</span>
+          <p>Simply having you nearby</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SURPRISE MESSAGE -->
+  <section class="surprise">
+
+    <div class="container surprise-box">
+
+      <h2 class="section-title">
+        One More Thing...
+      </h2>
+
+      <p class="section-subtitle">
+        There's a little message hidden here.
+      </p>
+
+      <button class="surprise-btn" onclick="showMessage()">
+        Open It 💌
+      </button>
+
+      <div id="surpriseMessage">
+        No matter how far away you go,
+        I hope you remember that you were once
+        an important part of someone's story.
+
+        <br><br>
+
+        And some stories don't really end.
+        They simply continue from different places. ✨
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FINAL -->
+  <section class="final">
+
+    <div class="final-content">
+
+      <h2>Not Goodbye.</h2>
+
+      <p>
+        Just a different chapter.
+        A different place.
+        A little more distance.
+
+        <br><br>
+
+        But the memories stay.
+
+        <br><br>
+
+        Until our paths cross again. ♡
+      </p>
+
+      <div class="final-heart">
+        ♡
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <script>
+
+    /* Surprise message */
+
+    function showMessage() {
+
+      const message =
+        document.getElementById("surpriseMessage");
+
+      if (message.style.display === "block") {
+
+        message.style.display = "none";
+
+      } else {
+
+        message.style.display = "block";
+
+        createHeartBurst();
+
+      }
+    }
+
+
+    /* Floating hearts */
+
+    function createHeart() {
+
+      const heart =
+        document.createElement("div");
+
+      heart.classList.add("heart");
+
+      const symbols = [
+        "♡",
+        "♥",
+        "✦",
+        "✨",
+        "🤍"
+      ];
+
+      heart.innerHTML =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+      heart.style.left =
+        Math.random() * 100 + "vw";
+
+      heart.style.fontSize =
+        (12 + Math.random() * 20) + "px";
+
+      heart.style.animationDuration =
+        (5 + Math.random() * 7) + "s";
+
+      document
+        .getElementById("hearts")
+        .appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 12000);
+    }
+
+
+    setInterval(createHeart, 900);
+
+
+    /* Extra hearts when opening surprise */
+
+    function createHeartBurst() {
+
+      for (let i = 0; i < 15; i++) {
+
+        setTimeout(() => {
+          createHeart();
+        }, i * 100);
+
+      }
+    }
+
+  </script>
+
+</body>
+</html>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For my favourite person cousin/person💋💌</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: #fff8f8;
+      color: #3d3035;
+      overflow-x: hidden;
+    }
+
+    /* Floating hearts */
+    .hearts {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 10;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -30px;
+      font-size: 20px;
+      animation: floatUp linear forwards;
+      opacity: 0.7;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+
+      15% {
+        opacity: 0.8;
+      }
+
+      100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px;
+      background:
+        radial-gradient(circle at top left, #ffdce5, transparent 35%),
+        radial-gradient(circle at bottom right, #e9dcff, transparent 35%),
+        #fff8f8;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      animation: fadeIn 2s ease;
+    }
+
+    .small-title {
+      font-size: 1rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #a66b7b;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 9vw, 7rem);
+      line-height: 1;
+      color: #6c4050;
+      margin-bottom: 25px;
+    }
+
+    .hero p {
+      font-size: 1.25rem;
+      line-height: 1.8;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .scroll-btn {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 14px 28px;
+      border-radius: 30px;
+      background: #6c4050;
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .scroll-btn:hover {
+      transform: translateY(-4px);
+      background: #8b5869;
+    }
+
+    /* Sections */
+    section {
+      padding: 90px 20px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.7rem;
+      color: #6c4050;
+      margin-bottom: 20px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: #856d75;
+      margin-bottom: 50px;
+      font-size: 1.05rem;
+    }
+
+    /* Letter */
+    .letter-section {
+      background: #fff;
+    }
+
+    .letter {
+      max-width: 750px;
+      margin: auto;
+      background: #fffaf0;
+      padding: 50px;
+      border-radius: 8px;
+      box-shadow: 0 15px 40px rgba(80, 40, 50, 0.1);
+      border: 1px solid #eadbd0;
+      position: relative;
+    }
+
+    .letter::before {
+      content: "♡";
+      position: absolute;
+      top: 15px;
+      right: 25px;
+      font-size: 35px;
+      color: #c78698;
+    }
+
+    .letter p {
+      font-size: 1.15rem;
+      line-height: 2;
+      margin-bottom: 20px;
+    }
+
+    .signature {
+      margin-top: 35px;
+      font-style: italic;
+      color: #8a5365;
+    }
+
+    /* Memories */
+    .memories {
+      background: #f9eff3;
+    }
+
+    .memory-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .memory-card {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(80, 40, 50, 0.08);
+      transition: 0.3s;
+    }
+
+    .memory-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .memory-icon {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .memory-card h3 {
+      color: #704454;
+      margin-bottom: 12px;
+    }
+
+    .memory-card p {
+      line-height: 1.7;
+      color: #68575d;
+    }
+
+    /* Things I'll miss */
+    .miss-section {
+      background: #fff;
+    }
+
+    .miss-list {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .miss-item {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 20px;
+      margin-bottom: 15px;
+      background: #fff5f7;
+      border-radius: 14px;
+      transition: 0.3s;
+    }
+
+    .miss-item:hover {
+      transform: translateX(8px);
+    }
+
+    .miss-item span {
+      font-size: 1.5rem;
+    }
+
+    /* Surprise */
+    .surprise {
+      text-align: center;
+      background: linear-gradient(135deg, #f5e4eb, #eee5fa);
+    }
+
+    .surprise-box {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    #surpriseMessage {
+      display: none;
+      margin-top: 30px;
+      padding: 35px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(70, 40, 60, 0.1);
+      font-size: 1.2rem;
+      line-height: 1.9;
+      animation: fadeIn 1s ease;
+    }
+
+    .surprise-btn {
+      border: none;
+      background: #6c4050;
+      color: white;
+      padding: 16px 30px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .surprise-btn:hover {
+      transform: scale(1.05);
+    }
+
+    /* Final */
+    .final {
+      min-height: 70vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: #33262c;
+      color: white;
+    }
+
+    .final-content {
+      max-width: 750px;
+    }
+
+    .final h2 {
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      margin-bottom: 25px;
+      color: #ffe2ea;
+    }
+
+    .final p {
+      font-size: 1.2rem;
+      line-height: 1.9;
+      color: #eadde1;
+    }
+
+    .final-heart {
+      font-size: 4rem;
+      margin-top: 30px;
+      animation: heartbeat 1.5s infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.2);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 700px) {
+      .memory-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .letter {
+        padding: 30px 22px;
+      }
+
+      section {
+        padding: 70px 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating hearts -->
+  <div class="hearts" id="hearts"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+
+      <div class="small-title">
+        A little something for you
+      </div>
+
+      <h1>Until We Meet Again</h1>
+
+      <p>
+        distance may come but we are still the weridos we both are 💕
+      </p>
+
+      <a href="#letter" class="scroll-btn">
+        Read My Letter ↓
+      </a>
+
+    </div>
+  </section>
+
+
+  <!-- LETTER -->
+  <section class="letter-section" id="letter">
+
+    <div class="container">
+
+      <h2 class="section-title">
+        A Letter For You
+      </h2>
+
+      <p class="section-subtitle">
+        There are some things that are easier to write than say.
+      </p>
+
+      <div class="letter">
+
+        <p>
+          Dear krish 💓,
+        </p>
+
+        <p>
+         Hey, i actually wanted to write an actual letter for you but i made this to make it unique hehehe. I kno
